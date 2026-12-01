@@ -1,0 +1,2 @@
+- [x] Save contact form messages securely and verify a real submission reaches the database.
+- [ ] Send each new submission to Gulshan's Gmail after a verified sender domain is configured; email setup is currently blocked because no domain is configured.

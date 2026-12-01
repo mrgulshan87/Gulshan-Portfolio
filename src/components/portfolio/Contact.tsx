@@ -1,19 +1,46 @@
 import { useState, type FormEvent } from "react";
+import { useServerFn } from "@tanstack/react-start";
 import { Mail, Phone, MapPin, Linkedin, Github } from "lucide-react";
 import { SectionTitle } from "./SectionTitle";
+import { Button } from "@/components/ui/button";
+import { submitContactMessage } from "@/lib/contact.functions";
 import { toast } from "sonner";
 
 export function Contact() {
   const [sending, setSending] = useState(false);
+  const submitMessage = useServerFn(submitContactMessage);
 
-  const onSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const form = e.currentTarget;
+    const formData = new FormData(form);
     setSending(true);
-    setTimeout(() => {
+
+    try {
+      const result = await submitMessage({
+        data: {
+          name: String(formData.get("name") ?? ""),
+          email: String(formData.get("email") ?? ""),
+          message: String(formData.get("message") ?? ""),
+        },
+      });
+
+      if (!result.success) {
+        toast.error(
+          result.reason === "rate_limited"
+            ? "Please wait a minute before sending another message."
+            : "We couldn't save your message. Please try again.",
+        );
+        return;
+      }
+
+      form.reset();
+      toast.success("Your message was received. Thank you.");
+    } catch {
+      toast.error("We couldn't save your message. Please try again.");
+    } finally {
       setSending(false);
-      (e.target as HTMLFormElement).reset();
-      toast.success("Message sent — I'll get back to you soon.");
-    }, 700);
+    }
   };
 
   return (
@@ -32,6 +59,8 @@ export function Contact() {
                   required
                   type="text"
                   name="name"
+                  autoComplete="name"
+                  maxLength={100}
                   className="mt-2 w-full border-0 border-b border-border bg-transparent py-3 text-foreground outline-none transition-colors focus:border-primary"
                 />
               </label>
@@ -43,6 +72,8 @@ export function Contact() {
                   required
                   type="email"
                   name="email"
+                  autoComplete="email"
+                  maxLength={255}
                   className="mt-2 w-full border-0 border-b border-border bg-transparent py-3 text-foreground outline-none transition-colors focus:border-primary"
                 />
               </label>
@@ -55,16 +86,18 @@ export function Contact() {
                 required
                 name="message"
                 rows={6}
+                maxLength={4000}
                 className="mt-2 w-full resize-y border border-border bg-transparent px-4 py-3 text-foreground outline-none transition-colors focus:border-primary"
               />
             </label>
-            <button
+            <Button
               type="submit"
+              variant="outline"
               disabled={sending}
-              className="inline-flex items-center gap-2 rounded-full border border-foreground/40 px-10 py-4 text-sm font-semibold uppercase tracking-widest text-foreground transition-all hover:border-primary hover:text-primary disabled:opacity-60"
+              className="h-auto rounded-full border-foreground/40 bg-transparent px-10 py-4 text-sm font-semibold uppercase tracking-widest text-foreground shadow-none transition-all hover:border-primary hover:bg-transparent hover:text-primary"
             >
-              {sending ? "Sending…" : "Send Message"}
-            </button>
+              {sending ? "Saving…" : "Send Message"}
+            </Button>
           </form>
 
           <div className="space-y-10">

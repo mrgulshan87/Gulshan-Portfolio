@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+Contact form submissions are validated in a TanStack server function and stored in a service-role-only table so visitors cannot read or alter messages.
