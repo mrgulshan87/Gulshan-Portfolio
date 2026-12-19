@@ -18,8 +18,8 @@ const CERTS = [
 const EDUCATION = [
   {
     school: "Imarticus Learning",
-    degree: "PG Program in Data Science & Analytics with GenAI",
-    period: "2026 — Present",
+    degree: "PG Program in Data Science & Analytics with GenAI — 78%",
+    period: "2026",
     location: "Hyderabad",
   },
   {
@@ -30,7 +30,7 @@ const EDUCATION = [
   },
   {
     school: "Narayana Junior College",
-    degree: "Telangana State Board (MPC) — CGPA 7.2",
+    degree: "Telangana State Board (MPC) — 72%",
     period: "2019 — 2021",
     location: "Hyderabad",
   },
