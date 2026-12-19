@@ -2,7 +2,7 @@ import { SectionTitle } from "./SectionTitle";
 
 const ROLE = {
   role: "Rider Shift In-Charge",
-  subtitle: "(Assistant Manager)",
+  subtitle: "(Assistant Manager, June 2025 – November 2025)",
   company: "Zepto",
   location: "Hyderabad",
   bullets: [
