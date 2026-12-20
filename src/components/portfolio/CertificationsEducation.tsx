@@ -18,8 +18,8 @@ const CERTS = [
 const EDUCATION = [
   {
     school: "Imarticus Learning",
-    degree: "PG Program in Data Science & Analytics with GenAI — 78%",
-    period: "2026",
+    degree: "PG Program in Data Science & Analytics with GenAI",
+    period: "2026 · 78%",
     location: "Hyderabad",
   },
   {
