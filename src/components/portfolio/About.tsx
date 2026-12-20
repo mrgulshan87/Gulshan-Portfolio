@@ -46,7 +46,7 @@ export function About() {
             </div>
             <div className="flex items-center gap-3 text-sm text-muted-foreground">
               <GraduationCap size={16} className="text-primary" />
-              <span>Imarticus Learning — PG in Data Science &amp; Analytics with GenAI (2026–Present)</span>
+              <span>Imarticus Learning — PG in Data Science &amp; Analytics with GenAI (2026) — 78%</span>
             </div>
           </div>
 
