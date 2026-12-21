@@ -22,9 +22,9 @@ const PROJECTS = [
     tagline: "Capstone Project 2 · Student wellness analytics",
     tags: ["Python", "Machine Learning", "SHAP", "Streamlit", "GenAI"],
     summary:
-      "Built an interactive educational prototype exploring how digital habits, sleep, activity, academic pressure, and social support relate to student-wellness categories, with explainable predictions and optional AI-powered guidance.",
+      "Developed an AI-powered wellness prediction system using Python, Machine Learning, SHAP, and Generative AI, delivered through an interactive Streamlit app for wellness assessments and personalized guidance.",
     takeaway:
-      "A responsible, end-to-end analytics workflow using synthetic data; predictions are educational estimates, not clinical assessments.",
+      "Predicts Good, Moderate, and At-Risk categories, explains key influencing factors, and offers personalized recommendations as educational estimates—not clinical assessments.",
     image: wellbeingIQImg,
     link: "https://github.com/mrgulshan87/WellbeingIQ-AI-Powered-Student-Wellness-Prediction-and-Guidance-System",
   },

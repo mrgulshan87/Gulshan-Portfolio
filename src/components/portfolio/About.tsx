@@ -26,17 +26,17 @@ export function About() {
             We can turn data into <span className="text-primary">decisions</span>.
           </h3>
           <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-            I'm a data analytics professional who completed Imarticus Learning's Postgraduate
-            Program in Data Science &amp; Analytics with GenAI in 2026, earning 78%. I work with
-            Excel, SQL, Python, statistics, Power BI and machine learning, applying methods such
-            as Random Forest, NLP and PCA to practical projects. I also use ChatGPT and Copilot
-            to support analysis and reporting.
+            I'm a results-driven data analytics professional with a B.Tech in Electronics and
+            Communication Engineering and a completed Postgraduate Program in Data Science &amp;
+            Analytics with GenAI from Imarticus Learning (2026, 78%). I work across Excel, SQL,
+            Python, Statistics, Power BI, Tableau, Machine Learning and GenAI, turning data into
+            clear insights, dashboards and predictive solutions.
           </p>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-            At Zepto, I managed 160+ riders and supported operations for 1,100+ orders. Through
-            data-driven performance monitoring and shift optimization, I helped reduce RTO from
-            17% to 8%, improve on-time delivery from 82% to 96%, and increase rider productivity
-            by 15%.
+            I bring hands-on analytics experience across data analysis, visualization, predictive
+            modelling and AI-powered projects. At Zepto, I managed 160+ riders and supported
+            operations for 1,100+ orders, helping reduce RTO from 17% to 8%, improve on-time
+            delivery from 82% to 96%, and increase rider productivity by 15%.
           </p>
 
           <div className="mt-8 space-y-3">

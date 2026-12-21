@@ -10,25 +10,54 @@ const COUNTERS = [
 
 const TAGS = [
   {
-    heading: "Data & BI Tools",
+    heading: "Data & BI",
     items: [
       "Excel (Pivot Tables, VLOOKUP, INDEX-MATCH)",
-      "SQL (Joins, Aggregations)",
-      "Python (Pandas, NumPy)",
-      "Power BI / Tableau",
+      "SQL (Joins, CTEs, Window Functions)",
+      "Power BI (DAX)",
+      "Tableau",
+      "Statistics & Hypothesis Testing",
+      "Data Cleaning, EDA & Visualization",
     ],
   },
   {
     heading: "Programming & ML",
-    items: ["Machine Learning", "Deep Learning", "Statistics", "Hypothesis Testing", "scikit-learn", "Random Forest", "NLP", "PCA"],
+    items: [
+      "Python (Pandas, NumPy, Matplotlib)",
+      "Machine Learning (scikit-learn)",
+      "Deep Learning (CNN, ANN)",
+      "NLP & SHAP",
+    ],
   },
   {
-    heading: "GenAI & Productivity",
-    items: ["ChatGPT", "Copilot", "Prompt Engineering", "AI-Assisted Reporting"],
+    heading: "GenAI & Tools",
+    items: [
+      "ChatGPT",
+      "Copilot",
+      "Gemini",
+      "Prompt Engineering",
+      "LLMs & RAG",
+      "Streamlit",
+      "Flask",
+      "MySQL",
+      "Jupyter Notebook",
+      "VS Code",
+      "GitHub",
+      "MS Office",
+    ],
   },
   {
-    heading: "Other",
-    items: ["MySQL", "MS Office", "Project Management", "Communication", "Design Thinking"],
+    heading: "Professional Skills",
+    items: [
+      "Analytical Thinking",
+      "Problem-Solving",
+      "Communication",
+      "Team Leadership",
+      "Decision-Making",
+      "Time Management",
+      "Adaptability",
+      "Team Collaboration",
+    ],
   },
 ];
 
@@ -84,7 +113,7 @@ export function Skills() {
           ))}
         </div>
 
-        <div className="mt-20 grid gap-10 md:grid-cols-3">
+        <div className="mt-20 grid gap-10 md:grid-cols-2 xl:grid-cols-4">
           {TAGS.map((group) => (
             <div key={group.heading}>
               <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-primary">
